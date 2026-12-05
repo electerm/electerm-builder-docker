@@ -6,6 +6,8 @@ Docker image for building electerm legacy packages with Ubuntu 18.04, Python 3.8
 
 It is needed because some Linux distributions, like UOS 1070/Ubuntu 18, use old glibc(ver<2.34), native libs like node-pty build with major current Linux distributions, like Ubuntu 22/24 can not work in these Linux distributions
 
+[Electerm documentation](https://docs.electerm.org)
+
 ## test run
 
 ```bash
